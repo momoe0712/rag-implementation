@@ -20,14 +20,14 @@ This project focuses on building a context extracting system using Retrieval-Aug
 ## Project Structure 
 
 ```
-├── chroma
+├── chroma                 # Database
 │   ├── chroma.sqlite3
 │   └── 8a7d5eb1-7ca0-4820-aaeb-bc020b4024dc
-├── admissions.pdf
+├── admissions.pdf         # PDF File
 ├── database.py
 ├── requirements.txt
 ├── solution.py
-├── README.md   
+└── README.md   
 ```
 
 ---
